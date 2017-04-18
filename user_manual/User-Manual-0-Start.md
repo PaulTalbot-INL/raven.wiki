@@ -8,6 +8,7 @@ Printed March 2017
 
 Principle Investigator
  - Cristian Rabiti
+
 Main Developers
  - Andrea Alfonsi
  - Joshua Cogliati
@@ -17,6 +18,7 @@ Main Developers
  - Dan P. Maljovec
  - Paul W. Talbot
  - Sonat Sen
+
 Contributors
  - Jun Chen
  - Alessandro Bandini
